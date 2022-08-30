@@ -1,5 +1,5 @@
 # Фикс управление яркостью дисплея и тиринга.
-В файл `/etc/X11/xorg.conf` отредактируйте секции:
+В файле `/etc/X11/xorg.conf` отредактируйте секции:
 ```
 Section "Device"
     Identifier     "Device0"
@@ -23,7 +23,7 @@ EndSection
 ```
 
 # Настройка клавиатуры.
-В файл `/etc/X11/xorg.conf.d/00-keyboard.conf` добавить секцию:
+Создать файл `/etc/X11/xorg.conf.d/00-keyboard.conf` и добавить секцию:
 ```
 Section "InputClass"  
     Identifier "system-keyboard"  
@@ -35,7 +35,7 @@ EndSection
 ```
 
 # Настройка тачпада.
-В файл `/etc/X11/xorg.conf.d/70-synaptics.conf` добавить секции:
+Создать файл `/etc/X11/xorg.conf.d/70-synaptics.conf` и добавить секции:
 ```
 Section "InputClass"
         Identifier "touchpad catchall"
