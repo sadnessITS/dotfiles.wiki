@@ -22,7 +22,7 @@ Section "Screen"
 EndSection
 ```
 
-# Настройка клавиатуры.
+# Настройка раскладки клавиатуры.
 Создать файл `/etc/X11/xorg.conf.d/00-keyboard.conf` и добавить секцию:
 ```
 Section "InputClass"  
