@@ -1,4 +1,4 @@
-# Перечень переменных
+# Перечень переменных.
 Поместить в файл `/etc/environment` строки:
 ```
 _JAVA_OPTIONS='-Dswing.defaultlaf=com.sun.java.swing.plaf.gtk.GTKLookAndFeel'
