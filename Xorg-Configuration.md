@@ -22,6 +22,12 @@ Section "Screen"
 EndSection
 ```
 
+# Если xorg не стартует с nvidia драйвером, ссылаясь на ошибку инициализации, стоит попробовать отключить modesetting.
+В файле `/boot/grub/grub.cfg` добавить параметры:
+```
+nomodeset nouveau.modeset=0
+```
+
 # Настройка раскладки клавиатуры.
 Создать файл `/etc/X11/xorg.conf.d/00-keyboard.conf` и добавить секцию:
 ```
