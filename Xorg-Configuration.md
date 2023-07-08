@@ -1,4 +1,4 @@
-# Фикс управления яркостью дисплея и тиринга.
+# Фикс управления яркостью дисплея и тиринга; настройка DPI.
 В файле `/etc/X11/xorg.conf` отредактируйте секции:
 ```
 Section "Device"
@@ -6,6 +6,7 @@ Section "Device"
     Driver         "nvidia"
     VendorName     "NVIDIA Corporation"
     Option "RegistryDwords" "EnableBrightnessControl=1"
+    Option         "DPI" "96 x 96"
 EndSection
 
 Section "Screen"
